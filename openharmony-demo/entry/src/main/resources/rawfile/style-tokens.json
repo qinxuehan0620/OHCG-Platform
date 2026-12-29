@@ -1,0 +1,27 @@
+{
+  "color": {
+    "foreground": "#1f2937",
+    "background": "#ffffff",
+    "accent": "#2563eb",
+    "warning": "#f59e0b",
+    "danger": "#dc2626"
+  },
+  "fontSize": {
+    "title": 16,
+    "body": 14,
+    "small": 12
+  },
+  "spacing": {
+    "small": 4,
+    "medium": 8,
+    "large": 16
+  },
+  "radius": {
+    "card": 12,
+    "control": 6
+  },
+  "border": {
+    "color": "#d1d5db",
+    "width": 1
+  }
+}

@@ -1,0 +1,24 @@
+/**
+ * {{project_name}} / {{card_name}}（{{card_id}} v{{card_version}}）
+ * 由 OHCG 模板库 {{template_library_version}} 生成 · 目标 SDK：{{sdk_version}}
+ *
+ * 生成清单摘要：{{component_count}} 个组件，模板命中 {{template_hit_count}}/{{component_count}}。
+ * 说明：这是可供 DevEco Studio 接续开发的 API 12 卡片骨架；遥测数值由端侧运行时
+ * 通过 LocalStorage / 应用内数据机制注入，卡片本身不承担后台长驻接收职责。
+ */
+@Entry
+@Component
+struct WidgetCard {
+  @LocalStorageProp('telemetry') telemetry: string = '{}';
+  @LocalStorageProp('alarmLevel') alarmLevel: string = 'normal';
+
+  build() {
+    Stack({ alignContent: Alignment.TopStart }) {
+{{component_views}}
+    }
+    .width('100%')
+    .height('100%')
+    .backgroundColor('#07111F')
+    .padding(2)
+  }
+}

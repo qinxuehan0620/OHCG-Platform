@@ -1,0 +1,13 @@
+{
+  "name": "ohcg-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OpenHarmony service-card generation service (zero third-party runtime dependencies)",
+  "type": "commonjs",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "generate:sample": "node src/cli.js generate examples/demo/spec.json examples/demo/param-dict.json dist/demo"
+  }
+}

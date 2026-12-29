@@ -1,0 +1,288 @@
+{
+  "$comment": "OHCG 一体化平台自定义端到端测试数据：三张卡片、12 个组件、覆盖全部 8 类编辑器组件及 number/boolean/enum 三种参数字典类型。整体可直接作为 /api/integration/generate 与 /api/integration/tune 的请求体。",
+  "projectId": "ohcg-custom-tianshu-20261224",
+  "projectName": "天枢一号三卡遥测联调",
+  "cardIndex": 0,
+  "spec": {
+    "specVersion": "1.3.0",
+    "sdkVersion": "12",
+    "cards": [
+      {
+        "name": "电源与热控",
+        "size": "4x4",
+        "components": [
+          {
+            "id": "c01",
+            "type": "valuePanel",
+            "rect": { "x": 0.04, "y": 0.05, "w": 0.44, "h": 0.40 },
+            "binding": {
+              "paramId": "P-2101",
+              "decimals": 1,
+              "refreshLevel": 5,
+              "range": { "min": 0, "max": 32 }
+            }
+          },
+          {
+            "id": "c02",
+            "type": "gaugeDashboard",
+            "rect": { "x": 0.52, "y": 0.05, "w": 0.44, "h": 0.40 },
+            "binding": {
+              "paramId": "P-2102",
+              "decimals": 2,
+              "refreshLevel": 5,
+              "range": { "min": 0, "max": 20 }
+            }
+          },
+          {
+            "id": "c03",
+            "type": "alarmLamp",
+            "rect": { "x": 0.04, "y": 0.52, "w": 0.44, "h": 0.40 },
+            "binding": {
+              "paramId": "P-2103",
+              "decimals": 1,
+              "refreshLevel": 3,
+              "range": { "min": -20, "max": 80 }
+            },
+            "alarm": { "low": -5, "high": 45, "level": 2, "debounceMs": 1600 }
+          },
+          {
+            "id": "c04",
+            "type": "alarmBar",
+            "rect": { "x": 0.52, "y": 0.52, "w": 0.44, "h": 0.40 },
+            "binding": {
+              "paramId": "P-2104",
+              "decimals": 1,
+              "refreshLevel": 4,
+              "range": { "min": 60, "max": 110 }
+            },
+            "alarm": { "low": 80, "high": 103, "level": 3, "debounceMs": 900 }
+          }
+        ]
+      },
+      {
+        "name": "姿态与测控",
+        "size": "4x4",
+        "components": [
+          {
+            "id": "c11",
+            "type": "timelineCurve",
+            "rect": { "x": 0.04, "y": 0.05, "w": 0.44, "h": 0.40 },
+            "binding": {
+              "paramId": "P-2111",
+              "decimals": 2,
+              "refreshLevel": 6,
+              "range": { "min": -5, "max": 5 }
+            }
+          },
+          {
+            "id": "c12",
+            "type": "commandButton",
+            "rect": { "x": 0.52, "y": 0.05, "w": 0.44, "h": 0.40 },
+            "binding": {
+              "paramId": "P-2112",
+              "decimals": 0,
+              "refreshLevel": 3,
+              "range": { "min": 0, "max": 1 }
+            }
+          },
+          {
+            "id": "c13",
+            "type": "statusItem",
+            "rect": { "x": 0.04, "y": 0.52, "w": 0.44, "h": 0.40 },
+            "binding": {
+              "paramId": "P-2113",
+              "decimals": 0,
+              "refreshLevel": 2,
+              "range": { "min": 0, "max": 2 }
+            }
+          },
+          {
+            "id": "c14",
+            "type": "textFallback",
+            "rect": { "x": 0.52, "y": 0.52, "w": 0.44, "h": 0.40 },
+            "binding": {
+              "paramId": "P-2114",
+              "decimals": 0,
+              "refreshLevel": 1,
+              "range": { "min": 0, "max": 2 }
+            }
+          }
+        ]
+      },
+      {
+        "name": "应急摘要",
+        "size": "2x2",
+        "components": [
+          {
+            "id": "c21",
+            "type": "timelineCurve",
+            "rect": { "x": 0.04, "y": 0.05, "w": 0.44, "h": 0.40 },
+            "binding": {
+              "paramId": "P-2121",
+              "decimals": 1,
+              "refreshLevel": 8,
+              "range": { "min": 0, "max": 100 }
+            }
+          },
+          {
+            "id": "c22",
+            "type": "alarmLamp",
+            "rect": { "x": 0.52, "y": 0.05, "w": 0.44, "h": 0.40 },
+            "binding": {
+              "paramId": "P-2122",
+              "decimals": 1,
+              "refreshLevel": 5,
+              "range": { "min": -20, "max": 80 }
+            },
+            "alarm": { "low": 0, "high": 60, "level": 1, "debounceMs": 500 }
+          },
+          {
+            "id": "c23",
+            "type": "statusItem",
+            "rect": { "x": 0.04, "y": 0.52, "w": 0.44, "h": 0.40 },
+            "binding": {
+              "paramId": "P-2123",
+              "decimals": 0,
+              "refreshLevel": 2,
+              "range": { "min": 0, "max": 3 }
+            }
+          },
+          {
+            "id": "c24",
+            "type": "commandButton",
+            "rect": { "x": 0.52, "y": 0.52, "w": 0.44, "h": 0.40 },
+            "binding": {
+              "paramId": "P-2124",
+              "decimals": 0,
+              "refreshLevel": 2,
+              "range": { "min": 0, "max": 1 }
+            }
+          }
+        ]
+      }
+    ],
+    "globalPolicy": {
+      "defaultRefresh": 4,
+      "fallback": "structure"
+    }
+  },
+  "dict": {
+    "version": "1.0.0",
+    "params": [
+      {
+        "paramId": "P-2101",
+        "name": "母线电压",
+        "unit": "V",
+        "range": { "min": 0, "max": 32 },
+        "samplePeriod": 100,
+        "dataType": "number",
+        "sourceColumn": "bus_voltage"
+      },
+      {
+        "paramId": "P-2102",
+        "name": "太阳阵电流",
+        "unit": "A",
+        "range": { "min": 0, "max": 20 },
+        "samplePeriod": 200,
+        "dataType": "number",
+        "sourceColumn": "array_current"
+      },
+      {
+        "paramId": "P-2103",
+        "name": "蓄电池温度",
+        "unit": "℃",
+        "range": { "min": -20, "max": 80 },
+        "samplePeriod": 500,
+        "dataType": "number",
+        "sourceColumn": "battery_temp"
+      },
+      {
+        "paramId": "P-2104",
+        "name": "舱内气压",
+        "unit": "kPa",
+        "range": { "min": 60, "max": 110 },
+        "samplePeriod": 250,
+        "dataType": "number",
+        "sourceColumn": "cabin_pressure"
+      },
+      {
+        "paramId": "P-2111",
+        "name": "三轴角速度",
+        "unit": "°/s",
+        "range": { "min": -5, "max": 5 },
+        "samplePeriod": 50,
+        "dataType": "number",
+        "sourceColumn": "gyro_rate"
+      },
+      {
+        "paramId": "P-2112",
+        "name": "载荷加电状态",
+        "unit": "布尔",
+        "range": { "min": 0, "max": 1 },
+        "samplePeriod": 1000,
+        "dataType": "boolean",
+        "sourceColumn": "payload_power"
+      },
+      {
+        "paramId": "P-2113",
+        "name": "测控链路模式",
+        "unit": "模式",
+        "range": { "min": 0, "max": 2 },
+        "samplePeriod": 500,
+        "dataType": "enum",
+        "sourceColumn": "link_mode"
+      },
+      {
+        "paramId": "P-2114",
+        "name": "软件基线编号",
+        "unit": "版本",
+        "range": { "min": 0, "max": 2 },
+        "samplePeriod": 1000,
+        "dataType": "enum",
+        "sourceColumn": "software_baseline"
+      },
+      {
+        "paramId": "P-2121",
+        "name": "剩余电量趋势",
+        "unit": "%",
+        "range": { "min": 0, "max": 100 },
+        "samplePeriod": 1000,
+        "dataType": "number",
+        "sourceColumn": "battery_soc_trend"
+      },
+      {
+        "paramId": "P-2122",
+        "name": "热控回路温度",
+        "unit": "℃",
+        "range": { "min": -20, "max": 80 },
+        "samplePeriod": 500,
+        "dataType": "number",
+        "sourceColumn": "thermal_loop_temp"
+      },
+      {
+        "paramId": "P-2123",
+        "name": "相机工作模式",
+        "unit": "模式",
+        "range": { "min": 0, "max": 3 },
+        "samplePeriod": 1000,
+        "dataType": "enum",
+        "sourceColumn": "camera_mode"
+      },
+      {
+        "paramId": "P-2124",
+        "name": "数传链路开关",
+        "unit": "布尔",
+        "range": { "min": 0, "max": 1 },
+        "samplePeriod": 500,
+        "dataType": "boolean",
+        "sourceColumn": "downlink_enabled"
+      }
+    ]
+  },
+  "config": {
+    "fps": 30,
+    "duration_seconds": 10,
+    "scenario": "jitter",
+    "seed": 20261224
+  }
+}

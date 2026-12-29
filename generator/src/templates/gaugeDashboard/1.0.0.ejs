@@ -1,0 +1,10 @@
+Column() {
+  Text("<%= param.name %>").fontSize(12).fontColor('#64748B')
+  Stack({ alignContent: Alignment.Center }) {
+    Circle().width(64).height(64).fill('#DBEAFE')
+    Text("-- <%= param.unit %>").fontSize(14).fontColor('#1D4ED8')
+  }
+}
+.padding(8)
+.backgroundColor('#FFFFFF')
+.borderRadius(8)

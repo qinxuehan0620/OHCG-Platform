@@ -1,0 +1,8 @@
+{
+  "modelVersion": "5.0.0",
+  "description": "OHCG HarmonyOS service-card project for Local Emulator",
+  "version": "1.0.0",
+  "name": "ohcg-harmonyos-card",
+  "dependencies": {},
+  "devDependencies": {}
+}

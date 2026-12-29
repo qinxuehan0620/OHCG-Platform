@@ -1,0 +1,58 @@
+{
+  "specVersion": "2.0.0",
+  "sdkVersion": "12",
+  "cards": [
+    {
+      "name": "卫星能源监测",
+      "size": "4x4",
+      "components": [
+        {
+          "id": "solar-power",
+          "type": "timelineCurve",
+          "rect": { "x": 0.04, "y": 0.04, "w": 0.92, "h": 0.34 },
+          "binding": {
+            "paramId": "P-1030",
+            "decimals": 1,
+            "refreshLevel": 5,
+            "range": { "min": 0, "max": 600 }
+          }
+        },
+        {
+          "id": "battery-charge",
+          "type": "gaugeDashboard",
+          "rect": { "x": 0.04, "y": 0.42, "w": 0.44, "h": 0.26 },
+          "binding": {
+            "paramId": "P-1027",
+            "decimals": 0,
+            "refreshLevel": 2,
+            "range": { "min": 0, "max": 100 }
+          }
+        },
+        {
+          "id": "bus-voltage",
+          "type": "valuePanel",
+          "rect": { "x": 0.52, "y": 0.42, "w": 0.44, "h": 0.26 },
+          "binding": {
+            "paramId": "P-1024",
+            "decimals": 1,
+            "refreshLevel": 5,
+            "range": { "min": 0, "max": 30 }
+          }
+        },
+        {
+          "id": "rectifier-temperature",
+          "type": "alarmLamp",
+          "rect": { "x": 0.04, "y": 0.72, "w": 0.92, "h": 0.24 },
+          "binding": {
+            "paramId": "P-1033",
+            "decimals": 1,
+            "refreshLevel": 5,
+            "range": { "min": -20, "max": 120 }
+          },
+          "alarm": { "low": 0, "high": 80, "level": 2, "debounceMs": 800 }
+        }
+      ]
+    }
+  ],
+  "globalPolicy": { "defaultRefresh": 5, "fallback": "text" }
+}

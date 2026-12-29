@@ -1,0 +1,1 @@
+﻿import fs from 'node:fs';import {compile} from '@vue/compiler-dom';const s=fs.readFileSync('src/main.js','utf8');compile(s.slice(s.indexOf('template:`')+10,s.lastIndexOf('`}')));console.log('Vue template compilation passed');

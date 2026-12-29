@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "version",
+    "params"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "params": {
+      "type": "array",
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "required": [
+          "paramId",
+          "name",
+          "unit",
+          "range",
+          "samplePeriod",
+          "dataType",
+          "sourceColumn"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "paramId": {
+            "type": "string",
+            "pattern": "^P-[0-9]{4}$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "unit": {
+            "type": "string"
+          },
+          "range": {
+            "type": "object",
+            "required": [
+              "min",
+              "max"
+            ],
+            "properties": {
+              "min": {
+                "type": "number"
+              },
+              "max": {
+                "type": "number"
+              }
+            },
+            "additionalProperties": false
+          },
+          "samplePeriod": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "dataType": {
+            "enum": [
+              "number",
+              "boolean",
+              "enum"
+            ]
+          },
+          "sourceColumn": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+import { formBindingData, FormExtensionAbility, formProvider } from '@kit.FormKit';
+import { Want } from '@kit.AbilityKit';
+import { hilog } from '@kit.PerformanceAnalysisKit';
+
+const DOMAIN: number = 0x0000;
+const TAG: string = 'OHCGWidgetAbility';
+
+/**
+ * 服务卡片生命周期骨架。
+ * 端侧运行时负责接收遥测帧并缓存；本 Ability 在系统允许的刷新时机把摘要写入
+ * LocalStorage，再由 WidgetCard.ets 渲染。数据接收与界面渲染保持分离（SRS IF-02）。
+ */
+export default class WidgetCardAbility extends FormExtensionAbility {
+  onAddForm(want: Want): formBindingData.FormBindingData {
+    hilog.info(DOMAIN, TAG, 'onAddForm');
+    return formBindingData.createFormBindingData({});
+  }
+
+  onUpdateForm(formId: string): void {
+    hilog.info(DOMAIN, TAG, 'onUpdateForm: %{public}s', formId);
+    formProvider.updateForm(formId, formBindingData.createFormBindingData({}));
+  }
+
+  onRemoveForm(formId: string): void {
+    hilog.info(DOMAIN, TAG, 'onRemoveForm: %{public}s', formId);
+  }
+}

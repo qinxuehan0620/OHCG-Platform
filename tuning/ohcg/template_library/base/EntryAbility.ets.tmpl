@@ -1,0 +1,32 @@
+import { AbilityConstant, UIAbility, Want } from '@kit.AbilityKit';
+import { hilog } from '@kit.PerformanceAnalysisKit';
+import { window } from '@kit.ArkUI';
+
+const DOMAIN: number = 0x0000;
+const TAG: string = 'OHCGEntryAbility';
+
+/**
+ * {{project_name}} / {{card_name}}
+ * 由 OHCG 模板库 {{template_library_version}} 生成，目标 SDK：{{sdk_version}}。
+ * 说明：本文件为 API 12 工程骨架，正式编译与签名仍交由 DevEco Studio 完成。
+ */
+export default class EntryAbility extends UIAbility {
+  onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
+    hilog.info(DOMAIN, TAG, 'EntryAbility onCreate');
+  }
+
+  onDestroy(): void {
+    hilog.info(DOMAIN, TAG, 'EntryAbility onDestroy');
+  }
+
+  onWindowStageCreate(windowStage: window.WindowStage): void {
+    hilog.info(DOMAIN, TAG, 'EntryAbility onWindowStageCreate');
+    windowStage.loadContent('pages/Index', (err) => {
+      if (err.code) {
+        hilog.error(DOMAIN, TAG, 'Failed to load pages/Index: %{public}s', JSON.stringify(err));
+        return;
+      }
+      hilog.info(DOMAIN, TAG, 'Succeeded in loading pages/Index');
+    });
+  }
+}

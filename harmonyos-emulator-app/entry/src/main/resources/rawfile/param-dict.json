@@ -1,0 +1,41 @@
+{
+  "version": "dict-demo-1.0.0",
+  "params": [
+    {
+      "paramId": "P-0001",
+      "name": "母线电压",
+      "unit": "V",
+      "range": {
+        "min": 18,
+        "max": 36
+      },
+      "samplePeriod": 200,
+      "dataType": "数值",
+      "sourceColumn": "name"
+    },
+    {
+      "paramId": "P-0002",
+      "name": "设备温度",
+      "unit": "℃",
+      "range": {
+        "min": -40,
+        "max": 100
+      },
+      "samplePeriod": 500,
+      "dataType": "数值",
+      "sourceColumn": "name"
+    },
+    {
+      "paramId": "P-0003",
+      "name": "电源电流",
+      "unit": "A",
+      "range": {
+        "min": 0,
+        "max": 12
+      },
+      "samplePeriod": 100,
+      "dataType": "数值",
+      "sourceColumn": "name"
+    }
+  ]
+}

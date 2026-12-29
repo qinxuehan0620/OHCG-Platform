@@ -1,0 +1,12 @@
+Column() {
+  Text("趋势 · <%= param.name %>").fontSize(12).fontColor('#64748B')
+  Row() {
+    ForEach([0, 1, 2, 3, 4, 5], (item: number) => {
+      Rect().width(14).height(10 + item * 5).fill('#3B82F6').margin({ right: 3 })
+    })
+  }.alignItems(VerticalAlign.Bottom).height(48)
+  Text("单位：<%= param.unit %> · 降采样显示").fontSize(10).fontColor('#64748B')
+}
+.padding(8)
+.backgroundColor('#FFFFFF')
+.borderRadius(8)

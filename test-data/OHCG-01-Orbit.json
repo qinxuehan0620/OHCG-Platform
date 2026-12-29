@@ -1,0 +1,66 @@
+{
+  "specVersion": "3.1.0",
+  "sdkVersion": "12",
+  "cards": [
+    {
+      "name": "轨道机动概览",
+      "size": "2x2",
+      "components": [
+        {
+          "id": "sensor-1029",
+          "type": "valuePanel",
+          "rect": {
+            "x": 0.04,
+            "y": 0.04,
+            "w": 0.92,
+            "h": 0.44
+          },
+          "binding": {
+            "paramId": "P-1029",
+            "decimals": 1,
+            "refreshLevel": 5,
+            "range": {
+              "min": -180,
+              "max": 180
+            }
+          },
+          "alarm": {
+            "low": -120,
+            "high": 120,
+            "level": 2,
+            "debounceMs": 400
+          }
+        },
+        {
+          "id": "sensor-1032",
+          "type": "gaugeDashboard",
+          "rect": {
+            "x": 0.04,
+            "y": 0.52,
+            "w": 0.92,
+            "h": 0.44
+          },
+          "binding": {
+            "paramId": "P-1032",
+            "decimals": 0,
+            "refreshLevel": 2,
+            "range": {
+              "min": 0,
+              "max": 100
+            }
+          },
+          "alarm": {
+            "low": 20,
+            "high": 100,
+            "level": 3,
+            "debounceMs": 800
+          }
+        }
+      ]
+    }
+  ],
+  "globalPolicy": {
+    "defaultRefresh": 5,
+    "fallback": "text"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "name": "OHCG 航天组件与工程模板库",
+  "version": "1.0.0",
+  "sdk_version": "API 12",
+  "compatible_sdk_versions": ["API 12"],
+  "description": "课程原型的 API 12 工程骨架模板与八类航天语义组件模板。",
+  "api_whitelist": [
+    "Alignment",
+    "Blank",
+    "Canvas",
+    "Circle",
+    "Column",
+    "Divider",
+    "FontWeight",
+    "FormExtensionAbility",
+    "Image",
+    "Path",
+    "Progress",
+    "Rect",
+    "Row",
+    "Shape",
+    "Stack",
+    "Text",
+    "UIAbility",
+    "VerticalAlign",
+    "formBindingData",
+    "formProvider",
+    "hilog",
+    "window"
+  ],
+  "component_templates": {
+    "telemetry_value": {
+      "label": "数值面板",
+      "version": "1.0.0",
+      "file": "components/telemetry_value.ets.tmpl",
+      "sizes": ["small", "medium", "large"],
+      "apis": ["Column", "Row", "Text", "Blank", "FontWeight", "VerticalAlign"]
+    },
+    "timeline_chart": {
+      "label": "时序曲线",
+      "version": "1.0.0",
+      "file": "components/timeline_chart.ets.tmpl",
+      "sizes": ["medium", "large"],
+      "apis": ["Column", "Row", "Stack", "Text", "Blank", "Shape", "Path", "Divider", "FontWeight"]
+    },
+    "threshold_gauge": {
+      "label": "分级告警条",
+      "version": "1.0.0",
+      "file": "components/threshold_gauge.ets.tmpl",
+      "sizes": ["small", "medium", "large"],
+      "apis": ["Column", "Row", "Text", "Blank", "Progress", "FontWeight"]
+    },
+    "attitude_indicator": {
+      "label": "姿态指示",
+      "version": "1.0.0",
+      "file": "components/attitude_indicator.ets.tmpl",
+      "sizes": ["medium", "large"],
+      "apis": ["Column", "Row", "Stack", "Text", "Blank", "Shape", "Circle", "Path", "FontWeight"]
+    },
+    "power_bus": {
+      "label": "母线电源",
+      "version": "1.0.0",
+      "file": "components/power_bus.ets.tmpl",
+      "sizes": ["small", "medium", "large"],
+      "apis": ["Column", "Row", "Text", "Blank", "Progress", "FontWeight"]
+    },
+    "link_status": {
+      "label": "链路状态",
+      "version": "1.0.0",
+      "file": "components/link_status.ets.tmpl",
+      "sizes": ["small", "medium", "large"],
+      "apis": ["Column", "Row", "Text", "Blank", "Circle", "Progress", "FontWeight"]
+    },
+    "storage_status": {
+      "label": "存储状态",
+      "version": "1.0.0",
+      "file": "components/storage_status.ets.tmpl",
+      "sizes": ["small", "medium", "large"],
+      "apis": ["Column", "Row", "Text", "Blank", "Progress", "FontWeight"]
+    },
+    "mode_status": {
+      "label": "工作模式",
+      "version": "1.0.0",
+      "file": "components/mode_status.ets.tmpl",
+      "sizes": ["small", "medium", "large"],
+      "apis": ["Column", "Row", "Text", "Blank", "FontWeight"]
+    }
+  },
+  "project_files": [
+    {"path": "AppScope/app.json5", "template": "base/app.json5.tmpl"},
+    {"path": "build-profile.json5", "template": "base/build-profile.json5.tmpl"},
+    {"path": "oh-package.json5", "template": "base/oh-package.json5.tmpl"},
+    {"path": "hvigorfile.ts", "template": "base/hvigorfile.ts.tmpl"},
+    {"path": "entry/build-profile.json5", "template": "base/entry-build-profile.json5.tmpl"},
+    {"path": "entry/oh-package.json5", "template": "base/entry-oh-package.json5.tmpl"},
+    {"path": "entry/hvigorfile.ts", "template": "base/entry-hvigorfile.ts.tmpl"},
+    {"path": "entry/src/main/module.json5", "template": "base/module.json5.tmpl"},
+    {"path": "entry/src/main/ets/entryability/EntryAbility.ets", "template": "base/EntryAbility.ets.tmpl"},
+    {"path": "entry/src/main/ets/widget/WidgetCardAbility.ets", "template": "base/WidgetCardAbility.ets.tmpl"},
+    {"path": "entry/src/main/ets/widget/pages/WidgetCard.ets", "template": "base/WidgetCard.ets.tmpl"},
+    {"path": "entry/src/main/ets/pages/Index.ets", "template": "base/Index.ets.tmpl"},
+    {"path": "entry/src/main/ets/common/TelemetryStore.ets", "template": "base/TelemetryStore.ets.tmpl"},
+    {"path": "entry/src/main/resources/base/profile/form_config.json", "template": "base/form_config.json.tmpl"},
+    {"path": "entry/src/main/resources/base/profile/main_pages.json", "template": "base/main_pages.json.tmpl"},
+    {"path": "entry/src/main/resources/base/element/string.json", "template": "base/string.json.tmpl"},
+    {"path": "entry/src/main/resources/base/element/color.json", "template": "base/color.json.tmpl"}
+  ]
+}

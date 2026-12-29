@@ -1,0 +1,36 @@
+[project]
+name = "ohcg-tuning"
+version = "1.0.0"
+description = "面向航天地面终端的 OpenHarmony 服务卡片生成与调优平台——Python 仿真调优"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "Flask==3.1.2",
+    "waitress==3.0.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.4.2",
+    "pytest-cov==7.0.0",
+    "playwright==1.55.0",
+]
+
+[project.scripts]
+ohcg = "ohcg.__main__:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q --strict-markers"
+markers = [
+    "performance: 对应 SRS 表 4-1 的性能与规模验证",
+    "e2e: 浏览器端到端验证（需要已安装的 Chromium/Chrome）",
+]
+
+[tool.coverage.run]
+source = ["ohcg"]
+omit = ["ohcg/web.py", "ohcg/__main__.py"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true

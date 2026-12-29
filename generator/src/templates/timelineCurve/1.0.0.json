@@ -1,0 +1,8 @@
+{
+  "templateId": "timelineCurve@1.0.0",
+  "componentType": "timelineCurve",
+  "sdkVersion": "12",
+  "entryFile": "1.0.0.ejs",
+  "slots": [],
+  "styleTokens": ["color.accent", "spacing.medium", "radius.card"]
+}

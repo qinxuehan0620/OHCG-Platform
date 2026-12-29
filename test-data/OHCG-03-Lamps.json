@@ -1,0 +1,116 @@
+{
+  "specVersion": "3.3.0",
+  "sdkVersion": "12",
+  "cards": [
+    {
+      "name": "四级告警演示",
+      "size": "4x4",
+      "components": [
+        {
+          "id": "sensor-1025",
+          "type": "alarmLamp",
+          "rect": {
+            "x": 0.04,
+            "y": 0.04,
+            "w": 0.44,
+            "h": 0.44
+          },
+          "binding": {
+            "paramId": "P-1025",
+            "decimals": 1,
+            "refreshLevel": 5,
+            "range": {
+              "min": -40,
+              "max": 100
+            }
+          },
+          "alarm": {
+            "low": -40,
+            "high": 50,
+            "level": 1,
+            "debounceMs": 0
+          }
+        },
+        {
+          "id": "sensor-1033",
+          "type": "alarmLamp",
+          "rect": {
+            "x": 0.52,
+            "y": 0.04,
+            "w": 0.44,
+            "h": 0.44
+          },
+          "binding": {
+            "paramId": "P-1033",
+            "decimals": 1,
+            "refreshLevel": 5,
+            "range": {
+              "min": -20,
+              "max": 120
+            }
+          },
+          "alarm": {
+            "low": -20,
+            "high": 60,
+            "level": 2,
+            "debounceMs": 200
+          }
+        },
+        {
+          "id": "sensor-1035",
+          "type": "alarmLamp",
+          "rect": {
+            "x": 0.04,
+            "y": 0.52,
+            "w": 0.44,
+            "h": 0.44
+          },
+          "binding": {
+            "paramId": "P-1035",
+            "decimals": 1,
+            "refreshLevel": 5,
+            "range": {
+              "min": 0,
+              "max": 100
+            }
+          },
+          "alarm": {
+            "low": 0,
+            "high": 55,
+            "level": 3,
+            "debounceMs": 400
+          }
+        },
+        {
+          "id": "sensor-1040",
+          "type": "alarmLamp",
+          "rect": {
+            "x": 0.52,
+            "y": 0.52,
+            "w": 0.44,
+            "h": 0.44
+          },
+          "binding": {
+            "paramId": "P-1040",
+            "decimals": 0,
+            "refreshLevel": 5,
+            "range": {
+              "min": 0,
+              "max": 6000
+            }
+          },
+          "alarm": {
+            "low": 0,
+            "high": 3200,
+            "level": 4,
+            "debounceMs": 600
+          }
+        }
+      ]
+    }
+  ],
+  "globalPolicy": {
+    "defaultRefresh": 5,
+    "fallback": "text"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "string": [
+    { "name": "app_name", "value": "OHCG 遥测演示" },
+    { "name": "module_desc", "value": "由 OHCG 生成的 OpenHarmony 服务卡片工程" },
+    { "name": "EntryAbility_desc", "value": "遥测卡片预览入口" },
+    { "name": "widget_label", "value": "航天遥测监视卡片" }
+  ]
+}

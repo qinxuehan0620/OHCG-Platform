@@ -1,0 +1,44 @@
+      // {{id}} · 分级告警条｜条件 {{alarm_condition_label}}｜防抖 {{debounce}} 个样本
+      Column() {
+        Row() {
+          Text('{{title}}')
+            .fontSize(12)
+            .fontColor('#9BB4D3')
+          Blank()
+          Text('{{alarm_level_label}}')
+            .fontSize(9)
+            .fontColor('{{alarm_color}}')
+        }
+        .width('100%')
+
+        Progress({ value: {{gauge_value}}, total: 100 })
+          .width('100%')
+          .height(6)
+          .color('{{alarm_color}}')
+          .backgroundColor('#19314B')
+          .margin({ top: 10 })
+
+        Row() {
+          Text('下限 {{alarm_lower_text}}')
+            .fontSize(9)
+            .fontColor('#5E7A9C')
+          Blank()
+          Text('上限 {{alarm_upper_text}}')
+            .fontSize(9)
+            .fontColor('#5E7A9C')
+        }
+        .width('100%')
+        .margin({ top: 6 })
+
+        Text('{{param_name}} · {{param_id}}')
+          .fontSize(9)
+          .fontColor('#5E7A9C')
+      }
+      .padding(12)
+      .backgroundColor('#0C1D31')
+      .borderRadius(12)
+      .border({ width: 1, color: '{{border_color}}' })
+      .position({ x: '{{x}}%', y: '{{y}}%' })
+      .width('{{w}}%')
+      .height('{{h}}%')
+

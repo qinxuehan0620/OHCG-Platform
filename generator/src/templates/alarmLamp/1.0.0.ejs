@@ -1,0 +1,8 @@
+Column({ space: 5 }) {
+  Text("<%= param.name %>").fontSize(14).fontWeight(FontWeight.Medium).fontColor('#162944')
+  Circle().width(24).height(24).fill('#94A3B8')
+  Text("<%= component.alarm.level %>" === "" ? "未启用告警" : "等待数据").fontSize(13).fontColor('#50627C')
+}
+.padding(8)
+.backgroundColor('#FFFFFF')
+.borderRadius(8)

@@ -1,0 +1,1 @@
+{"name":"ohcg-editor","version":"1.0.0","type":"module","scripts":{"dev":"vite --host 127.0.0.1","build":"vite build","test":"node --test \u0026\u0026 node check-contrast.mjs"},"dependencies":{"vue":"3.5.13"},"devDependencies":{"vite":"6.0.5"}}

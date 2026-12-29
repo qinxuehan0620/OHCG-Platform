@@ -1,0 +1,14 @@
+{
+  "specVersion": "1.0.0",
+  "sdkVersion": "12",
+  "cards": [
+    {
+      "size": "2x2",
+      "components": [
+        { "id": "voltage-panel", "name": "母线电压", "type": "valuePanel", "rect": { "x": 0.04, "y": 0.05, "w": 0.92, "h": 0.42 }, "binding": { "paramId": "P-0001", "decimals": 1, "refreshLevel": 5 }, "alarm": { "low": 20, "high": 32, "level": 2, "debounceMs": 600 } },
+        { "id": "temperature-panel", "name": "设备温度", "type": "gauge", "rect": { "x": 0.04, "y": 0.52, "w": 0.92, "h": 0.42 }, "binding": { "paramId": "P-0002", "decimals": 1, "refreshLevel": 3 } }
+      ]
+    }
+  ],
+  "globalPolicy": { "defaultRefresh": 5, "fallback": "text" }
+}

@@ -1,0 +1,8 @@
+{
+  "string": [
+    { "name": "app_name", "value": "OHCG 工作台" },
+    { "name": "module_desc", "value": "遥测卡片编辑、预览与联调" },
+    { "name": "EntryAbility_desc", "value": "服务卡片编辑器" },
+    { "name": "widget_label", "value": "航天遥测监视卡片" }
+  ]
+}

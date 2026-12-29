@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 224" fill="none">
+  <defs>
+    <linearGradient id="sea" x2=".8" y2=".8">
+      <stop stop-color="#6599e9"/><stop offset="1" stop-color="#274990"/>
+    </linearGradient>
+    <linearGradient id="body" x2="0" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#b5d1f8"/>
+    </linearGradient>
+    <clipPath id="earth"><circle cx="438" cy="405" r="297"/></clipPath>
+    <g id="panel">
+      <path fill="#20396e" d="M53-24h104v57H53z"/>
+      <rect x="52" y="-28" width="105" height="56" rx="2" fill="#83ace9"/>
+      <path stroke="#214887" stroke-width="23" stroke-dasharray="23 2.5" d="M55-13.5h100 M55 13.5h100"/>
+      <path fill="#d2e6ff" opacity=".16" d="M105-28h49l-35 56H70z"/>
+    </g>
+  </defs>
+  <g fill="#739cdf" opacity=".7">
+    <circle cx="105" cy="60" r="3"/><circle cx="182" cy="28" r="2"/><circle cx="338" cy="104" r="3"/>
+    <circle cx="433" cy="35" r="4"/><circle cx="53" cy="177" r="2"/><circle cx="177" cy="192" r="4"/>
+  </g>
+  <g clip-path="url(#earth)">
+    <path fill="url(#sea)" d="M0 0h480v224H0z"/>
+    <path fill="#94bcf4" opacity=".63" d="m410 100-19 26 13 12-28 8-16 23 13 12 28-8 14-15 13 15-8 10 9 20 30-4 3-10 30 6V98ZM306 135l-20 30 28-11 10 7 14-16 24-6-6-13Z"/>
+    <path fill="#c0dbff" opacity=".55" d="M183 224q76-36 145-40l-58 17 11 3-48 20Zm148-12 69-19-25 11 10 2-31 6Z"/>
+  </g>
+  <g transform="translate(228 115) rotate(-23) skewX(9)">
+    <path stroke="#365282" stroke-width="10" d="M-65 0H65"/>
+    <use href="#panel"/><use href="#panel" transform="scale(-1 1)"/>
+    <rect x="-38" y="-34" width="76" height="79" rx="7" fill="#6689be"/>
+    <rect x="-38" y="-40" width="76" height="72" rx="6" fill="url(#body)"/>
+    <rect x="-29" y="-29" width="58" height="48" rx="5" fill="#7099d3"/>
+    <path fill="#23417a" d="M-16 34h32l4 18h-40z"/>
+    <circle r="19" fill="#1f3973"/><circle r="12" fill="#4072bd"/><circle cx="-4" cy="-4" r="5" fill="#97c3fa"/>
+    <path fill="#254989" d="M-9-40v-14H9v14z"/>
+    <path fill="#94b7e7" d="M-29-67q29 39 58 0Z"/>
+    <ellipse cy="-67" rx="29" ry="6" fill="#f3f8ff"/>
+    <path stroke="#5276ac" stroke-width="4" d="M0-67v-14"/><circle cy="-81" r="5" fill="#274e8d"/>
+  </g>
+</svg>

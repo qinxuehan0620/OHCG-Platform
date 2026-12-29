@@ -1,0 +1,56 @@
+{
+  "specVersion": "1.3.0",
+  "sdkVersion": "12",
+  "cards": [
+    {
+      "name": "电源分系统",
+      "size": "2x4",
+      "components": [
+        {
+          "id": "c1",
+          "type": "gaugeDashboard",
+          "rect": {
+            "x": 0.04,
+            "y": 0.06,
+            "w": 0.44,
+            "h": 0.38
+          },
+          "binding": {
+            "paramId": "P-1024",
+            "decimals": 1,
+            "refreshLevel": 5,
+            "range": {
+              "min": 0,
+              "max": 30
+            }
+          }
+        },
+        {
+          "id": "c2",
+          "type": "alarmLamp",
+          "rect": {
+            "x": 0.52,
+            "y": 0.06,
+            "w": 0.4,
+            "h": 0.38
+          },
+          "binding": {
+            "paramId": "P-1025",
+            "decimals": 1,
+            "refreshLevel": 5
+          },
+          "alarm": {
+            "low": 5,
+            "high": 28,
+            "level": 2,
+            "debounceMs": 800
+          }
+        }
+      ]
+    }
+  ],
+  "globalPolicy": {
+    "defaultRefresh": 5,
+    "fallback": "text"
+  }
+}

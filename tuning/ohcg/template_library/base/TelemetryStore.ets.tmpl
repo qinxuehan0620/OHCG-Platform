@@ -1,0 +1,25 @@
+/**
+ * 端侧遥测摘要骨架（SRS IF-02 / IF-05）。
+ *
+ * 真实运行时应由端侧后台服务通过 WebSocket 或串口接收遥测帧，按订阅关系缓存，
+ * 并以节流后的摘要通知卡片刷新。本文件仅给出字段约定，不包含真实数据链路。
+ */
+export interface TelemetrySnapshot {
+  frameSeq: number;
+  timestampMs: number;
+  values: Record<string, number>;
+}
+
+export interface AlarmSnapshot {
+  level: string;
+  active: boolean;
+  debounceSamples: number;
+}
+
+export const SUBSCRIBED_PARAMS: string[] = [
+{{subscribed_params}}
+];
+
+export function emptySnapshot(): TelemetrySnapshot {
+  return { frameSeq: 0, timestampMs: 0, values: {} };
+}

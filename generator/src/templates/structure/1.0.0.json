@@ -1,0 +1,8 @@
+{
+  "templateId": "structure@1.0.0",
+  "componentType": "structure",
+  "sdkVersion": "12",
+  "entryFile": "1.0.0.ejs",
+  "slots": [],
+  "styleTokens": ["color.foreground", "spacing.medium"]
+}

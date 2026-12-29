@@ -1,0 +1,28 @@
+/**
+ * {{project_name}} / {{card_name}}
+ * OHCG 生成的入口页占位，真实数据由端侧运行时注入服务卡片。
+ */
+@Entry
+@Component
+struct Index {
+  build() {
+    Column() {
+      Text('{{card_title_escaped}}')
+        .fontSize(22)
+        .fontWeight(FontWeight.Bold)
+        .fontColor('#E8F4FF')
+      Text('OpenHarmony 服务卡片 · {{sdk_version}} · v{{card_version}}')
+        .fontSize(12)
+        .fontColor('#72E4FF')
+        .margin({ top: 8 })
+      Text('请将服务卡片添加到桌面查看实时遥测。')
+        .fontSize(13)
+        .fontColor('#9BB4D3')
+        .margin({ top: 20 })
+    }
+    .width('100%')
+    .height('100%')
+    .justifyContent(FlexAlign.Center)
+    .backgroundColor('#07111F')
+  }
+}

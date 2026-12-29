@@ -1,0 +1,216 @@
+{
+  "specVersion": "3.4.0",
+  "sdkVersion": "12",
+  "cards": [
+    {
+      "name": "电源与负载",
+      "size": "4x4",
+      "components": [
+        {
+          "id": "sensor-1030",
+          "type": "timelineCurve",
+          "rect": {
+            "x": 0.04,
+            "y": 0.04,
+            "w": 0.92,
+            "h": 0.44
+          },
+          "binding": {
+            "paramId": "P-1030",
+            "decimals": 1,
+            "refreshLevel": 3,
+            "range": {
+              "min": 0,
+              "max": 600
+            }
+          }
+        },
+        {
+          "id": "sensor-1027",
+          "type": "gaugeDashboard",
+          "rect": {
+            "x": 0.04,
+            "y": 0.52,
+            "w": 0.44,
+            "h": 0.44
+          },
+          "binding": {
+            "paramId": "P-1027",
+            "decimals": 0,
+            "refreshLevel": 2,
+            "range": {
+              "min": 0,
+              "max": 100
+            }
+          },
+          "alarm": {
+            "low": 20,
+            "high": 100,
+            "level": 2,
+            "debounceMs": 400
+          }
+        },
+        {
+          "id": "sensor-1034",
+          "type": "alarmBar",
+          "rect": {
+            "x": 0.52,
+            "y": 0.52,
+            "w": 0.44,
+            "h": 0.44
+          },
+          "binding": {
+            "paramId": "P-1034",
+            "decimals": 1,
+            "refreshLevel": 5,
+            "range": {
+              "min": 0,
+              "max": 400
+            }
+          },
+          "alarm": {
+            "low": 0,
+            "high": 305,
+            "level": 3,
+            "debounceMs": 600
+          }
+        }
+      ]
+    },
+    {
+      "name": "舱内环境",
+      "size": "2x4",
+      "components": [
+        {
+          "id": "sensor-1028",
+          "type": "valuePanel",
+          "rect": {
+            "x": 0.04,
+            "y": 0.04,
+            "w": 0.44,
+            "h": 0.92
+          },
+          "binding": {
+            "paramId": "P-1028",
+            "decimals": 1,
+            "refreshLevel": 5,
+            "range": {
+              "min": 70,
+              "max": 120
+            }
+          },
+          "alarm": {
+            "low": 80,
+            "high": 110,
+            "level": 2,
+            "debounceMs": 600
+          }
+        },
+        {
+          "id": "sensor-1025",
+          "type": "alarmLamp",
+          "rect": {
+            "x": 0.52,
+            "y": 0.04,
+            "w": 0.44,
+            "h": 0.92
+          },
+          "binding": {
+            "paramId": "P-1025",
+            "decimals": 1,
+            "refreshLevel": 5,
+            "range": {
+              "min": -40,
+              "max": 100
+            }
+          },
+          "alarm": {
+            "low": -20,
+            "high": 65,
+            "level": 2,
+            "debounceMs": 600
+          }
+        }
+      ]
+    },
+    {
+      "name": "测控链路",
+      "size": "2x2",
+      "components": [
+        {
+          "id": "sensor-1031",
+          "type": "timelineCurve",
+          "rect": {
+            "x": 0.04,
+            "y": 0.04,
+            "w": 0.92,
+            "h": 0.44
+          },
+          "binding": {
+            "paramId": "P-1031",
+            "decimals": 1,
+            "refreshLevel": 5,
+            "range": {
+              "min": -120,
+              "max": 0
+            }
+          },
+          "alarm": {
+            "low": -100,
+            "high": 0,
+            "level": 1,
+            "debounceMs": 200
+          }
+        },
+        {
+          "id": "sensor-1038",
+          "type": "statusItem",
+          "rect": {
+            "x": 0.04,
+            "y": 0.52,
+            "w": 0.44,
+            "h": 0.44
+          },
+          "binding": {
+            "paramId": "P-1038",
+            "decimals": 1,
+            "refreshLevel": 2,
+            "range": {
+              "min": 0,
+              "max": 360
+            }
+          }
+        },
+        {
+          "id": "sensor-1039",
+          "type": "alarmLamp",
+          "rect": {
+            "x": 0.52,
+            "y": 0.52,
+            "w": 0.44,
+            "h": 0.44
+          },
+          "binding": {
+            "paramId": "P-1039",
+            "decimals": 1,
+            "refreshLevel": 5,
+            "range": {
+              "min": -20,
+              "max": 100
+            }
+          },
+          "alarm": {
+            "low": -10,
+            "high": 65,
+            "level": 3,
+            "debounceMs": 600
+          }
+        }
+      ]
+    }
+  ],
+  "globalPolicy": {
+    "defaultRefresh": 5,
+    "fallback": "text"
+  }
+}

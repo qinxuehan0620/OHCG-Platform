@@ -1,0 +1,8 @@
+{
+  "modelVersion": "5.0.0",
+  "description": "OHCG generated OpenHarmony API 12 service-card project",
+  "version": "1.0.0",
+  "name": "ohcg-generated-card",
+  "dependencies": {},
+  "devDependencies": { "@ohos/hvigor-ohos-plugin": "5.0.0" }
+}

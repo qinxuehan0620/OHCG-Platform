@@ -1,0 +1,12 @@
+Column() {
+  Text("分级告警 · <%= param.name %>").fontSize(12).fontColor('#64748B')
+  Row() {
+    Rect().width(28).height(10).fill('#22C55E').borderRadius(4)
+    Rect().width(28).height(10).fill('#F59E0B').borderRadius(4).margin({ left: 4 })
+    Rect().width(28).height(10).fill('#EF4444').borderRadius(4).margin({ left: 4 })
+  }
+  Text("-- <%= param.unit %>").fontSize(14).fontColor('#334155').margin({ top: 4 })
+}
+.padding(8)
+.backgroundColor('#FFFFFF')
+.borderRadius(8)

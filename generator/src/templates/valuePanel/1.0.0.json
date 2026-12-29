@@ -1,0 +1,8 @@
+{
+  "templateId": "valuePanel@1.0.0",
+  "componentType": "valuePanel",
+  "sdkVersion": "12",
+  "entryFile": "1.0.0.ejs",
+  "slots": [],
+  "styleTokens": ["color.foreground", "spacing.medium", "radius.card"]
+}

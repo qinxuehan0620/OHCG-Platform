@@ -1,0 +1,35 @@
+      // {{id}} · 工作模式｜绑定 {{param_id}}｜{{fps}} fps
+      Column() {
+        Row() {
+          Text('{{title}}')
+            .fontSize(12)
+            .fontColor('#9BB4D3')
+          Blank()
+          Text('MODE')
+            .fontSize(9)
+            .fontColor('#5E7A9C')
+        }
+        .width('100%')
+
+        Text('--')
+          .fontSize(24)
+          .fontWeight(FontWeight.Bold)
+          .fontColor('#E8F4FF')
+          .margin({ top: 10 })
+        Text('{{unit}}')
+          .fontSize(10)
+          .fontColor('#72E4FF')
+
+        Blank()
+        Text('{{param_name}}')
+          .fontSize(9)
+          .fontColor('#5E7A9C')
+      }
+      .padding(12)
+      .backgroundColor('#0C1D31')
+      .borderRadius(12)
+      .border({ width: 1, color: '{{border_color}}' })
+      .position({ x: '{{x}}%', y: '{{y}}%' })
+      .width('{{w}}%')
+      .height('{{h}}%')
+

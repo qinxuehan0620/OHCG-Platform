@@ -1,0 +1,209 @@
+{
+  "version": "1.0.0",
+  "params": [
+    {
+      "paramId": "P-1024",
+      "name": "母线电压",
+      "unit": "V",
+      "range": {
+        "min": 0,
+        "max": 30
+      },
+      "samplePeriod": 200,
+      "dataType": "number",
+      "sourceColumn": "voltage"
+    },
+    {
+      "paramId": "P-1025",
+      "name": "载荷温度",
+      "unit": "℃",
+      "range": {
+        "min": -40,
+        "max": 100
+      },
+      "samplePeriod": 200,
+      "dataType": "number",
+      "sourceColumn": "temperature"
+    },
+    {
+      "paramId": "P-1026",
+      "name": "母线电流",
+      "unit": "A",
+      "range": {
+        "min": -20,
+        "max": 50
+      },
+      "samplePeriod": 200,
+      "dataType": "number",
+      "sourceColumn": "current"
+    },
+    {
+      "paramId": "P-1027",
+      "name": "电池荷电状态",
+      "unit": "%",
+      "range": {
+        "min": 0,
+        "max": 100
+      },
+      "samplePeriod": 500,
+      "dataType": "number",
+      "sourceColumn": "soc"
+    },
+    {
+      "paramId": "P-1028",
+      "name": "舱内压力",
+      "unit": "kPa",
+      "range": {
+        "min": 70,
+        "max": 120
+      },
+      "samplePeriod": 500,
+      "dataType": "number",
+      "sourceColumn": "pressure"
+    },
+    {
+      "paramId": "P-1029",
+      "name": "姿态角",
+      "unit": "°",
+      "range": {
+        "min": -180,
+        "max": 180
+      },
+      "samplePeriod": 200,
+      "dataType": "number",
+      "sourceColumn": "attitude"
+    },
+    {
+      "paramId": "P-1030",
+      "name": "太阳阵功率",
+      "unit": "W",
+      "range": {
+        "min": 0,
+        "max": 600
+      },
+      "samplePeriod": 500,
+      "dataType": "number",
+      "sourceColumn": "solarPower"
+    },
+    {
+      "paramId": "P-1031",
+      "name": "通信信号强度",
+      "unit": "dBm",
+      "range": {
+        "min": -120,
+        "max": 0
+      },
+      "samplePeriod": 500,
+      "dataType": "number",
+      "sourceColumn": "signal"
+    },
+    {
+      "paramId": "P-1032",
+      "name": "推进剂余量",
+      "unit": "%",
+      "range": {
+        "min": 0,
+        "max": 100
+      },
+      "samplePeriod": 1000,
+      "dataType": "number",
+      "sourceColumn": "propellant"
+    },
+    {
+      "paramId": "P-1033",
+      "name": "整流器温度",
+      "unit": "℃",
+      "range": {
+        "min": -20,
+        "max": 120
+      },
+      "samplePeriod": 200,
+      "dataType": "number",
+      "sourceColumn": "rectifierTemp"
+    },
+    {
+      "paramId": "P-1034",
+      "name": "负载功率",
+      "unit": "W",
+      "range": {
+        "min": 0,
+        "max": 400
+      },
+      "samplePeriod": 200,
+      "dataType": "number",
+      "sourceColumn": "loadPower"
+    },
+    {
+      "paramId": "P-1035",
+      "name": "漏电流",
+      "unit": "mA",
+      "range": {
+        "min": 0,
+        "max": 100
+      },
+      "samplePeriod": 500,
+      "dataType": "number",
+      "sourceColumn": "leakageCurrent"
+    },
+    {
+      "paramId": "P-1036",
+      "name": "蓄电池电压",
+      "unit": "V",
+      "range": {
+        "min": 18,
+        "max": 32
+      },
+      "samplePeriod": 200,
+      "dataType": "number",
+      "sourceColumn": "batteryVoltage"
+    },
+    {
+      "paramId": "P-1037",
+      "name": "充电电流",
+      "unit": "A",
+      "range": {
+        "min": 0,
+        "max": 30
+      },
+      "samplePeriod": 200,
+      "dataType": "number",
+      "sourceColumn": "chargeCurrent"
+    },
+    {
+      "paramId": "P-1038",
+      "name": "天线方位角",
+      "unit": "°",
+      "range": {
+        "min": 0,
+        "max": 360
+      },
+      "samplePeriod": 500,
+      "dataType": "number",
+      "sourceColumn": "antennaAzimuth"
+    },
+    {
+      "paramId": "P-1039",
+      "name": "接收机温度",
+      "unit": "℃",
+      "range": {
+        "min": -20,
+        "max": 100
+      },
+      "samplePeriod": 500,
+      "dataType": "number",
+      "sourceColumn": "receiverTemp"
+    },
+    {
+      "paramId": "P-1040",
+      "name": "风机转速",
+      "unit": "rpm",
+      "range": {
+        "min": 0,
+        "max": 6000
+      },
+      "samplePeriod": 200,
+      "dataType": "number",
+      "sourceColumn": "fanSpeed"
+    }
+  ]
+}

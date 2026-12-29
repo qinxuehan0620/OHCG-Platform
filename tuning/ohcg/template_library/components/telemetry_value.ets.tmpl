@@ -1,0 +1,39 @@
+      // {{id}} · 数值面板｜绑定 {{param_id}}｜{{fps}} fps / {{tier_label}}
+      Column() {
+        Row() {
+          Text('{{title}}')
+            .fontSize(12)
+            .fontColor('#9BB4D3')
+          Blank()
+          Text('{{tier_label}}')
+            .fontSize(9)
+            .fontColor('#5E7A9C')
+        }
+        .width('100%')
+
+        Row() {
+          Text('--')
+            .fontSize(30)
+            .fontWeight(FontWeight.Bold)
+            .fontColor('#E8F4FF')
+          Text(' {{unit}}')
+            .fontSize(12)
+            .fontColor('#72E4FF')
+            .margin({ left: 4, bottom: 5 })
+        }
+        .width('100%')
+        .alignItems(VerticalAlign.Bottom)
+
+        Text('{{param_name}} · 量程 {{range_min}}–{{range_max}}')
+          .fontSize(9)
+          .fontColor('#5E7A9C')
+          .maxLines(1)
+      }
+      .padding(12)
+      .backgroundColor('#0C1D31')
+      .borderRadius(12)
+      .border({ width: 1, color: '{{border_color}}' })
+      .position({ x: '{{x}}%', y: '{{y}}%' })
+      .width('{{w}}%')
+      .height('{{h}}%')
+

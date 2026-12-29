@@ -1,0 +1,54 @@
+# Dependencies and build products
+node_modules/
+oh_modules/
+dist/
+build/
+.vite/
+.hvigor/
+.preview/
+**/rawfile/workbench.html
+*.tsbuildinfo
+*.log
+
+# Runtime state and test results
+/runtime-data/
+/generator/data/
+/test-data/results/
+/tuning/data/
+/tuning/artifacts/
+/artifacts/*
+*.hap
+*.app
+!/artifacts/ohcg-demo-unsigned.hap
+!/artifacts/ohcg-demo-unsigned.app
+!/artifacts/ohcg-harmonyos-emulator-unsigned.hap
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage*
+htmlcov/
+*.egg-info/
+
+# Local configuration and credentials
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+local.properties
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.p7b
+*.jks
+*.keystore
+*.csr

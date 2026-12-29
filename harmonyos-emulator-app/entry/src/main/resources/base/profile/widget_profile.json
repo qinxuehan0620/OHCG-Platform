@@ -1,0 +1,17 @@
+{
+  "forms": [
+    {
+      "name": "TelemetryWidget",
+      "displayName": "航天遥测监视卡片",
+      "description": "每张桌面卡片可独立换卡，点击读数刷新模拟数据",
+      "src": "./ets/widget/TelemetryCard.ets",
+      "uiSyntax": "arkts",
+      "window": { "designWidth": 720, "autoDesignWidth": true },
+      "defaultDimension": "2*2",
+      "supportDimensions": ["2*2", "2*4", "4*4"],
+      "updateEnabled": true,
+      "updateDuration": 1,
+      "isDefault": true
+    }
+  ]
+}

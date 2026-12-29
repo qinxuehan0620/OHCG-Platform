@@ -1,0 +1,232 @@
+{
+  "specVersion": "3.6.0",
+  "sdkVersion": "12",
+  "cards": [
+    {
+      "name": "母线供电",
+      "size": "2x2",
+      "components": [
+        {
+          "id": "sensor-1024",
+          "type": "gaugeDashboard",
+          "rect": {
+            "x": 0.04,
+            "y": 0.04,
+            "w": 0.92,
+            "h": 0.92
+          },
+          "binding": {
+            "paramId": "P-1024",
+            "decimals": 1,
+            "refreshLevel": 5
+          }
+        }
+      ]
+    },
+    {
+      "name": "载荷热控",
+      "size": "2x2",
+      "components": [
+        {
+          "id": "sensor-1025",
+          "type": "valuePanel",
+          "rect": {
+            "x": 0.04,
+            "y": 0.04,
+            "w": 0.92,
+            "h": 0.92
+          },
+          "binding": {
+            "paramId": "P-1025",
+            "decimals": 1,
+            "refreshLevel": 5
+          },
+          "alarm": {
+            "low": 5,
+            "high": 50,
+            "level": 2,
+            "debounceMs": 800
+          }
+        }
+      ]
+    },
+    {
+      "name": "电流趋势",
+      "size": "2x2",
+      "components": [
+        {
+          "id": "sensor-1026",
+          "type": "timelineCurve",
+          "rect": {
+            "x": 0.04,
+            "y": 0.04,
+            "w": 0.92,
+            "h": 0.92
+          },
+          "binding": {
+            "paramId": "P-1026",
+            "decimals": 1,
+            "refreshLevel": 5
+          }
+        }
+      ]
+    },
+    {
+      "name": "电池余量",
+      "size": "2x2",
+      "components": [
+        {
+          "id": "sensor-1027",
+          "type": "gaugeDashboard",
+          "rect": {
+            "x": 0.04,
+            "y": 0.04,
+            "w": 0.92,
+            "h": 0.92
+          },
+          "binding": {
+            "paramId": "P-1027",
+            "decimals": 0,
+            "refreshLevel": 5
+          }
+        }
+      ]
+    },
+    {
+      "name": "舱内环境",
+      "size": "2x2",
+      "components": [
+        {
+          "id": "sensor-1028",
+          "type": "valuePanel",
+          "rect": {
+            "x": 0.04,
+            "y": 0.04,
+            "w": 0.92,
+            "h": 0.92
+          },
+          "binding": {
+            "paramId": "P-1028",
+            "decimals": 1,
+            "refreshLevel": 5
+          }
+        }
+      ]
+    },
+    {
+      "name": "姿态监测",
+      "size": "2x2",
+      "components": [
+        {
+          "id": "sensor-1029",
+          "type": "valuePanel",
+          "rect": {
+            "x": 0.04,
+            "y": 0.04,
+            "w": 0.92,
+            "h": 0.92
+          },
+          "binding": {
+            "paramId": "P-1029",
+            "decimals": 1,
+            "refreshLevel": 5
+          }
+        }
+      ]
+    },
+    {
+      "name": "太阳阵发电",
+      "size": "2x2",
+      "components": [
+        {
+          "id": "sensor-1030",
+          "type": "timelineCurve",
+          "rect": {
+            "x": 0.04,
+            "y": 0.04,
+            "w": 0.92,
+            "h": 0.92
+          },
+          "binding": {
+            "paramId": "P-1030",
+            "decimals": 1,
+            "refreshLevel": 5
+          }
+        }
+      ]
+    },
+    {
+      "name": "测控链路",
+      "size": "2x2",
+      "components": [
+        {
+          "id": "sensor-1031",
+          "type": "timelineCurve",
+          "rect": {
+            "x": 0.04,
+            "y": 0.04,
+            "w": 0.92,
+            "h": 0.92
+          },
+          "binding": {
+            "paramId": "P-1031",
+            "decimals": 1,
+            "refreshLevel": 5
+          }
+        }
+      ]
+    },
+    {
+      "name": "推进剂储量",
+      "size": "2x2",
+      "components": [
+        {
+          "id": "sensor-1032",
+          "type": "gaugeDashboard",
+          "rect": {
+            "x": 0.04,
+            "y": 0.04,
+            "w": 0.92,
+            "h": 0.92
+          },
+          "binding": {
+            "paramId": "P-1032",
+            "decimals": 0,
+            "refreshLevel": 5
+          }
+        }
+      ]
+    },
+    {
+      "name": "整流器热控",
+      "size": "2x2",
+      "components": [
+        {
+          "id": "sensor-1033",
+          "type": "gaugeDashboard",
+          "rect": {
+            "x": 0.04,
+            "y": 0.04,
+            "w": 0.92,
+            "h": 0.92
+          },
+          "binding": {
+            "paramId": "P-1033",
+            "decimals": 1,
+            "refreshLevel": 5
+          },
+          "alarm": {
+            "low": 0,
+            "high": 85,
+            "level": 3,
+            "debounceMs": 800
+          }
+        }
+      ]
+    }
+  ],
+  "globalPolicy": {
+    "defaultRefresh": 5,
+    "fallback": "text"
+  }
+}

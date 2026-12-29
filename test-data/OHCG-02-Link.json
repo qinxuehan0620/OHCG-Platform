@@ -1,0 +1,85 @@
+{
+  "specVersion": "3.2.0",
+  "sdkVersion": "12",
+  "cards": [
+    {
+      "name": "地面站通信链路",
+      "size": "2x4",
+      "components": [
+        {
+          "id": "sensor-1031",
+          "type": "timelineCurve",
+          "rect": {
+            "x": 0.04,
+            "y": 0.04,
+            "w": 0.92,
+            "h": 0.44
+          },
+          "binding": {
+            "paramId": "P-1031",
+            "decimals": 1,
+            "refreshLevel": 5,
+            "range": {
+              "min": -120,
+              "max": 0
+            }
+          },
+          "alarm": {
+            "low": -95,
+            "high": 0,
+            "level": 2,
+            "debounceMs": 400
+          }
+        },
+        {
+          "id": "sensor-1038",
+          "type": "valuePanel",
+          "rect": {
+            "x": 0.04,
+            "y": 0.52,
+            "w": 0.44,
+            "h": 0.44
+          },
+          "binding": {
+            "paramId": "P-1038",
+            "decimals": 1,
+            "refreshLevel": 2,
+            "range": {
+              "min": 0,
+              "max": 360
+            }
+          }
+        },
+        {
+          "id": "sensor-1039",
+          "type": "alarmLamp",
+          "rect": {
+            "x": 0.52,
+            "y": 0.52,
+            "w": 0.44,
+            "h": 0.44
+          },
+          "binding": {
+            "paramId": "P-1039",
+            "decimals": 1,
+            "refreshLevel": 5,
+            "range": {
+              "min": -20,
+              "max": 100
+            }
+          },
+          "alarm": {
+            "low": -10,
+            "high": 65,
+            "level": 3,
+            "debounceMs": 600
+          }
+        }
+      ]
+    }
+  ],
+  "globalPolicy": {
+    "defaultRefresh": 5,
+    "fallback": "text"
+  }
+}

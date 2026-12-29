@@ -1,0 +1,20 @@
+{
+  "name": "ohcg-integrated-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OHCG | OpenHarmony 服务卡片编辑、工程生成与仿真调优",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/integration.test.js && node --test generator/tests/generator.test.js && npm run test:editor && node editor/check-contrast.mjs && node --test tests/custom-data.e2e.test.js",
+    "test:integration": "node --test tests/integration.test.js",
+    "test:custom-data": "node --test tests/custom-data.e2e.test.js",
+    "test:generator": "node --test generator/tests/generator.test.js",
+    "test:editor": "node --test editor/tests/domain.test.js editor/tests/theme.test.js editor/tests/protocol.test.js editor/tests/alarm.test.js editor/tests/desktop.test.js",
+    "build:editor": "npm --prefix editor run build",
+    "setup": "npm ci --prefix editor && npm run build:editor",
+    "build:workbench": "node editor/build-harmony.mjs"
+  }
+}
